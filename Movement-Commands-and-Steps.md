@@ -9,10 +9,27 @@
 - **Creating Movement**:
   - The following code block is used to move the robot. The 4th parameter in the function specifies which leg of the robot serves as the base link. In this example, leg 5 is used as the base link, and the EE coordinates are defined in relation to this base.
 
-### Sample Code
+### Sample Code (Straight move no EE turn)
 ```python
 # Calculate the positions using the inverse kinematics function
 theta1, theta2, theta3, theta4, theta5 = inverseKinematicsMQP(0, 3, 3, 5)
+
+### Sample Code (EE turn)
+```python
+# Calculate the new angles for turning using the inverse kinematics function
+theta1, theta2, theta3, theta4, theta5 = inverseKinematicsMQP(3.3, 0, -1, 5)
+
+# Move to the new angles calculated
+self.move_to(theta2, theta3, theta4, self.time_to_move)
+
+# Adjustments to individual motors for finer control during the turn
+self.motor_1.move_time_write(theta1-5, self.time_to_move)  # Adjusts motor 1
+self.motor_5.move_time_write(theta5-2, self.time_to_move)  # Adjusts motor 5
+
+# Ensure the movement duration is synchronized with the sleep time
+sleep(self.time_to_move)
+
+
 
 # Command to move the robot using the calculated angles
 # 'theta2, theta3, theta4' adjusts the position of the corresponding motors based on Inverse Kinematics calculations
