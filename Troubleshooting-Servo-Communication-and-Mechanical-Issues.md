@@ -8,7 +8,7 @@
 ### Potential Causes and Solutions
 1. **Timeout Error**:
    - The issue might be caused by a timeout error. Adjust the `timeout` variable in the `ServoBus` class to be at least 5.0 seconds.
-   - Location: Go to the library and modify the relevant class.
+   - Location: Go to the library and modify the BUSSERVO class.
 
 2. **Wiring Check**:
    - Inspect the wiring to ensure everything is connected properly.
