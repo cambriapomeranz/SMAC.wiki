@@ -5,7 +5,7 @@
 ## Pages
 
 - [Home](wiki/Home)
-- [Block Simulation](wiki/Simulation)
+- [Simulation](wiki/Simulation)
 - [Installation and Setup](wiki/Installation-and-Setup)
 - [Movement Commands and Steps](wiki/Movement-Commands-and-Steps)
 - [Running the ROS Nodes](wiki/Running-the-ROS-Nodes)
