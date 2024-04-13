@@ -1,7 +1,7 @@
 # Troubleshooting Servo Communication and Mechanical Issues
 
 ## Communication Issues
-### "Expected header b'UU'; received header b' '."
+### Expected header b'UU'; received header b' '.
   This indicates there is no communication or improper communication between the Raspberry Pi and the servos.
 
 ### Potential Causes and Solutions
