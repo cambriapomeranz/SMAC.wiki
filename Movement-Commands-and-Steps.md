@@ -18,6 +18,7 @@ theta1, theta2, theta3, theta4, theta5 = inverseKinematicsMQP(0, 3, 3, 5)
 # 'theta2, theta3, theta4' adjusts the position of the corresponding motors based on Inverse Kinematics calculations
 # '1' is the time in seconds for the move to complete
 self.move_to(theta2, theta3, theta4, 1)
+```
 
 
 ### Sample Code (Turn with EE)
