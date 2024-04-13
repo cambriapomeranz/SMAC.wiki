@@ -1,5 +1,4 @@
-<img width="790" alt="Screenshot 2024-04-13 at 2 25 04 PM" src="https://github.com/cambriapomeranz/MQP/assets/30950184/421805a2-a5a2-42a6-be0a-2a8edec473e4">
-<img width="525" alt="Screenshot 2024-04-13 at 2 25 14 PM" src="https://github.com/cambriapomeranz/MQP/assets/30950184/861546a1-f53d-41d5-b4bc-1eb29a1e38db">
+
 
 
 # Communication and Control Setup for Servos Using Raspberry Pi
@@ -8,6 +7,10 @@
 - Raspberry Pi
 - TTL connector
 - Power supply
+
+## PCB Diagram on the Inchworm
+<img width="790" alt="Screenshot 2024-04-13 at 2 25 04 PM" src="https://github.com/cambriapomeranz/MQP/assets/30950184/421805a2-a5a2-42a6-be0a-2a8edec473e4">
+<img width="525" alt="Screenshot 2024-04-13 at 2 25 14 PM" src="https://github.com/cambriapomeranz/MQP/assets/30950184/861546a1-f53d-41d5-b4bc-1eb29a1e38db">
 
 ## Library Setup and Wiring
 1. **Servo Communication**:
