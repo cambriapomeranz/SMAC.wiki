@@ -24,7 +24,7 @@ self.move_to(theta2, theta3, theta4, 1)
 ### Sample Code (Turn with EE)
 ```python
 # Calculate the new angles for turning using the inverse kinematics function
-theta1, theta2, theta3, theta4, theta5 = inverseKinematicsMQP(3.3, 0, -1, 5)
+theta1, theta2, theta3, theta4, theta5 = inverseKinematicsMQP(3.3, 0, -1, self.time_to_move)
 
 # Move to the new angles calculated
 self.move_to(theta2, theta3, theta4, self.time_to_move)
