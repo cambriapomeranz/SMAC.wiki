@@ -9,6 +9,25 @@
 - **Creating Movement**:
   - The following code block is used to move the robot. The 4th parameter in the function specifies which leg of the robot serves as the base link. In this example, leg 5 is used as the base link, and the EE coordinates are defined in relation to this base.
 
+
+## Step Status :hourglass_flowing_sand:
+
+| STEPS                          | Progress    |
+|--------------------------------|-------------|
+| Step forward - no block        | Works       |
+| Step forward - block           | Works       |
+| Step left - no block           | Works       |
+| Step left - block              | Works       |
+| Grab up forward - no block     | Works       |
+| Simplified Step down 1         | Works       |
+| Simplified Step down 2         | Works       |
+| Place up 2 - block             | Works       |
+| Place up 3 - block             | Works       |
+| Grab up left                   | Works       |
+| Step right                     | No function yet |
+| Step right block               | No function yet |
+
+
 ### Sample Code (No EE turn)
 ```python
 # Calculate the positions using the inverse kinematics function
