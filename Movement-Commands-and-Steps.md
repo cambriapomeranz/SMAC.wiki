@@ -19,6 +19,22 @@ theta1, theta2, theta3, theta4, theta5 = inverseKinematicsMQP(0, 3, 3, 5)
 # Calculate the new angles for turning using the inverse kinematics function
 theta1, theta2, theta3, theta4, theta5 = inverseKinematicsMQP(3.3, 0, -1, 5)
 
+### Sample Code
+```python
+# Calculate the positions using the inverse kinematics function
+theta1, theta2, theta3, theta4, theta5 = inverseKinematicsMQP(0, 3, 3, 5)
+
+# Command to move the robot using the calculated angles
+# 'theta2, theta3, theta4' adjusts the position of the corresponding motors based on Inverse Kinematics calculations
+# '1' is the time in seconds for the move to complete
+self.move_to(theta2, theta3, theta4, 1)
+
+
+### Sample Code (Turn with EE)
+```python
+# Calculate the new angles for turning using the inverse kinematics function
+theta1, theta2, theta3, theta4, theta5 = inverseKinematicsMQP(3.3, 0, -1, 5)
+
 # Move to the new angles calculated
 self.move_to(theta2, theta3, theta4, self.time_to_move)
 
@@ -29,9 +45,3 @@ self.motor_5.move_time_write(theta5-2, self.time_to_move)  # Adjusts motor 5
 # Ensure the movement duration is synchronized with the sleep time
 sleep(self.time_to_move)
 
-
-
-# Command to move the robot using the calculated angles
-# 'theta2, theta3, theta4' adjusts the position of the corresponding motors based on Inverse Kinematics calculations
-# '1' is the time in seconds for the move to complete
-self.move_to(theta2, theta3, theta4, 1)
