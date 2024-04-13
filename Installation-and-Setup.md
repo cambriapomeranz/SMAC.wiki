@@ -1,4 +1,4 @@
-# Raspberry Pi 4 Model B Setup Instructions
+# Setup Instructions
 
 ## Equipment and Software
 - Raspberry Pi 4 Model B
