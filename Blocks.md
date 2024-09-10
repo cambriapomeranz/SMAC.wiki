@@ -2,7 +2,7 @@
 
 ##Components Overview: 
 The cubes are made of the following components: 
-+ **3D printed chassis parts**: A Lid and Core component comprise the hypercube, see the STLs and SolidWorks files. Both parts need to be configured with a lot of heat-set thread inserts for [M3](LINK) and [M2](LINK) screws. See assembly section for more details.  
++ **3D printed chassis parts**: A Lid and Core component comprise the hypercube, see the STLs and SolidWorks files. Both parts need to be configured with a lot of heat-set thread inserts for M3 and M2 screws. See assembly section for more details.  
 + **Laser-cut face parts**: Each side has a laser-cut face for the Inchworm’s end-effector, or EE, to hook onto. The screw holes on the faces need to be manually chamfered after cutting. See assembly section for more details. 
 + **Magnet arrangement**: Each face of the cube has a magnet pattern that is radially symmetric, so that any face can attach to any other face of any other cube, regardless of orientation. Setting up the magnets correctly is **extremely tricky and easy to mess up**. Extracting the magnets usually means drilling a small hole from the backside and pushing the magnet out with a small Allen Key. The lids have these holes built in. See assembly section for correct installment of magnets.  
 + **Electronic-guts assembly**: The electronics consist of a Raspberry Pi centerboard PCB that connects to a faceboard PCBs for each of the six faces of the cube, and two LED units that light up two opposing sides of the cube for visual connection indication. 
